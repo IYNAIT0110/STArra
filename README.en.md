@@ -15,6 +15,9 @@ A Windows desktop assistant for office workers and independent creators. Capture
 
 ## New in v0.6.8
 
+- The Portal’s 77 built-in bookmarks now follow the Chinese, English or Japanese interface language. The AI group includes Grok, Google Antigravity and Muse. Descriptions appear beneath their cards. Settings cards align with the workspace, and the sidebar shadow and onboarding layout have been updated.
+- New MCP tools cover Inbox, pinned notes, recording moments, shortcuts, onboarding and Star Trace summaries. Writes and screenshots use the existing confirmation flow.
+
 Pin notes and capture annotated screenshots, mark moments during recordings, set double-tap shortcuts and replay the new workspace tour. The optional clean installation permanently clears local Starra data; standard setup keeps it.
 
 [Release notes](docs/releases/v0.6.8.md)
