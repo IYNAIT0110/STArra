@@ -6,19 +6,18 @@
 
 **简体中文 · [English](README.en.md)**
 
-[![Version v0.6.8](https://img.shields.io/badge/version-v0.6.8-626b78?style=flat)](docs/releases/v0.6.8.md) ![Platform](https://img.shields.io/badge/platform-Windows_10%20%2F%2011_x64-626b78)
+[![Version v0.6.9](https://img.shields.io/badge/version-v0.6.9-626b78?style=flat)](docs/releases/v0.6.9.md) ![Platform](https://img.shields.io/badge/platform-Windows_10%20%2F%2011_x64-626b78)
 ![Interface languages](https://img.shields.io/badge/UI-中文%20%7C%20English%20%7C%20日本語-687e70)
 
 [下载最新版](https://github.com/IYNAIT0110/STArra/releases/latest) · [使用指南](docs/使用指南.md) · [文档目录](docs/README.md) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/IYNAIT0110/STArra/issues)
 
-## v0.6.8 新功能
+## v0.6.9 新功能
 
-- 传送门的 77 个内置网站适配中英日三语，AI 分类包含 Grok、Google Antigravity 和 Muse。网站简介在卡片下方显示。设置卡片顶边与其他功能对齐，功能栏增加阴影，新手引导重新排版。
-- 扩充 MCP 工具，支持收件箱、贴点便签、录音标记、快捷键、新手引导及星迹摘要。写入和截图沿用确认流程。
+- 新增「朗读选中文字」。在 Starra 或支持的 Windows 应用里拖选文字，使用选区浮窗或全局快捷键朗读。
+- 使用本地 Qwen3-TTS，支持中文、英语、法语、西班牙语、德语等语言和 9 种音色。可按语言保存音色并试听。
+- 支持 GPU 加速、闲置模型复用和长文分段播放。朗读环境和模型需单独安装，详见下方配置说明。
 
-新增贴点便签、录音截图时间点、双击快捷键和首次使用引导。安装版提供可选的清洁安装，默认保留原有资料。
-
-[使用指南](docs/使用指南.md) · [发布说明](docs/releases/v0.6.8.md)
+[使用指南](docs/使用指南.md) · [发布说明](docs/releases/v0.6.9.md)
 
 ## 产品定位
 
@@ -37,10 +36,10 @@
 
 | 下载文件 | 用途 |
 | --- | --- |
-| [Windows 安装版](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.8/starra-0.6.8-setup.exe) | 常规安装，适合长期使用 |
-| [Windows 便携版](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.8/starra-0.6.8-portable.exe) | 免安装启动；应用数据仍保存在当前 Windows 用户目录，不会自动随 exe 携带 |
+| [Windows 安装版](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.9/starra-0.6.9-setup.exe) | 常规安装，适合长期使用 |
+| [Windows 便携版](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.9/starra-0.6.9-portable.exe) | 免安装启动；应用数据仍保存在当前 Windows 用户目录，不会自动随 exe 携带 |
 | [在线使用指南](docs/使用指南.md) | 功能说明和工作流程 |
-| [SHA256SUMS.txt](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.8/SHA256SUMS.txt) | 下载文件的 SHA-256 校验值 |
+| [SHA256SUMS.txt](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.9/SHA256SUMS.txt) | 下载文件的 SHA-256 校验值 |
 
 1. 从下载目录或桌面运行安装包，**不要把安装包放在旧安装目录内运行**。常规安装保留资料；选择清洁安装会永久删除本地 Starra 数据。建议先把胶囊备份导出到数据目录之外。
 2. 左键点击小球，打开功能栏；进入「织梦台」创建项目并选择项目文件夹。
@@ -140,7 +139,7 @@
 
 - [使用指南与全部文档](docs/README.md)
 - [项目文件看板](docs/织梦台文件看板.md) · [外观设置](docs/外观配色与质感.md)
-- [版本发布说明](docs/releases/v0.6.8.md) · [更新记录](CHANGELOG.md)
+- [版本发布说明](docs/releases/v0.6.9.md) · [更新记录](CHANGELOG.md)
 - [品牌故事](docs/STARRA-闪星品牌故事.md)
 
 遇到问题可在 [GitHub Issues](https://github.com/IYNAIT0110/STArra/issues) 提供版本号、Windows 版本、复现步骤和截图；涉及素材格式时注明扩展名及相关预览条件，请勿附带密钥或私人项目原件。

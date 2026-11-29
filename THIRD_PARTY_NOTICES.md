@@ -32,3 +32,7 @@ STArra 原创代码见根目录 MIT LICENSE。依赖和改编内容保留各自�
 Gooey Nav 随 STArra 应用使用，未作为可单独下载的组件产品发布。修改或再分发时请同时查看并遵守原始许可全文。
 
 `src/renderer/src/assets/examples/` 的三幅示意插画和对应卷轴示例为本项目原创教学内容，随项目 MIT 许可提供；不是第三方生成效果图或用户项目。
+
+### selection-hook
+
+Native desktop text-selection events for the Read Aloud overlay. MIT license. See [license](licenses/selection-hook-MIT.txt) and [upstream repository](https://github.com/0xfullex/selection-hook).
