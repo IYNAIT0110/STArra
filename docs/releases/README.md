@@ -2,7 +2,7 @@
 
 通过 [GitHub Releases](https://github.com/IYNAIT0110/STArra/releases) 查看公开发布时间、安装包、便携版和 SHA-256 校验文件。[CHANGELOG](../../CHANGELOG.md) 记录版本变化，版本说明位于本目录。
 
-当前版本：[v0.6.9 发布说明](v0.6.9.md) · [GitHub Release](https://github.com/IYNAIT0110/STArra/releases/tag/v0.6.9)。
+当前版本：[v0.7.0 发布说明](v0.7.0.md) · [GitHub Release](https://github.com/IYNAIT0110/STArra/releases/tag/v0.7.0)。
 
 ## 历史核对
 

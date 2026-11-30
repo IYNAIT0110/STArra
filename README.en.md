@@ -6,20 +6,22 @@ A Windows desktop assistant for office workers and independent creators. Capture
 
 **[简体中文](README.md) · English**
 
-[![Version v0.6.9](https://img.shields.io/badge/version-v0.6.9-626b78?style=flat)](docs/releases/v0.6.9.md) ![Platform](https://img.shields.io/badge/platform-Windows_10%20%2F%2011_x64-626b78)
+[![Version v0.7.0](https://img.shields.io/badge/version-v0.7.0-626b78?style=flat)](docs/releases/v0.7.0.md) ![Platform](https://img.shields.io/badge/platform-Windows_10%20%2F%2011_x64-626b78)
 ![Interface languages](https://img.shields.io/badge/UI-Chinese%20%7C%20English%20%7C%20Japanese-687e70)
 
 [Download](https://github.com/IYNAIT0110/STArra/releases/latest) · [Documentation](docs/README.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/IYNAIT0110/STArra/issues)
 
 > This README provides an English overview and setup guide. Most linked detailed guides and release notes are currently in Simplified Chinese. The application interface supports Chinese, English, and Japanese.
 
-## New in v0.6.9
+## New in v0.7.0
+
+- The three-orb mascot now appears on the login screen and desktop toolbar, with a launch transition and light/dark treatments.
 
 - Read selected text in Starra and supported Windows apps with a selection popover or global shortcut.
 - Local Qwen3-TTS supports ten languages and nine voices, with per-language preferences and voice previews.
 - Compatible NVIDIA GPUs accelerate synthesis. The model is reused between requests and longer selections play in segments while the rest is generated.
 
-[Release notes](docs/releases/v0.6.9.md)
+[Release notes](docs/releases/v0.7.0.md)
 
 ## What STArra is for
 
@@ -38,10 +40,10 @@ Requires **Windows 10 or 11, x64**. Choose your interface language in Settings.
 
 | Download | Purpose |
 | --- | --- |
-| [Windows installer](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.9/starra-0.6.9-setup.exe) | Standard installer for regular use |
-| [Windows portable build](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.9/starra-0.6.9-portable.exe) | Launch without installing. Application data still resides in the current Windows user profile; it does not automatically travel with the executable |
+| [Windows installer](https://github.com/IYNAIT0110/STArra/releases/download/v0.7.0/starra-0.7.0-setup.exe) | Standard installer for regular use |
+| [Windows portable build](https://github.com/IYNAIT0110/STArra/releases/download/v0.7.0/starra-0.7.0-portable.exe) | Launch without installing. Application data still resides in the current Windows user profile; it does not automatically travel with the executable |
 | [Online user guide](docs/使用指南.md) | Feature guides and workflows |
-| [SHA256SUMS.txt](https://github.com/IYNAIT0110/STArra/releases/download/v0.6.9/SHA256SUMS.txt) | SHA-256 checksums for the release files |
+| [SHA256SUMS.txt](https://github.com/IYNAIT0110/STArra/releases/download/v0.7.0/SHA256SUMS.txt) | SHA-256 checksums for the release files |
 
 1. Run the installer from Downloads or your desktop. **Do not run it from inside the existing installation directory.** Standard setup keeps data. Clean installation permanently deletes local Starra data. Export a Capsule backup outside the Starra data folder first.
 2. Left-click the ball to open the toolbar. Create a project in the project workspace and select its directory.
@@ -143,7 +145,7 @@ First-run content consists of public websites, original prompt examples and illu
 
 - [Documentation index — Chinese](docs/README.md)
 - [Project file board — Chinese](docs/织梦台文件看板.md) · [Appearance — Chinese](docs/外观配色与质感.md)
-- [Release notes](docs/releases/v0.6.9.md) · [Changelog — Chinese](CHANGELOG.md)
+- [Release notes](docs/releases/v0.7.0.md) · [Changelog — Chinese](CHANGELOG.md)
 - [Product story — Chinese](docs/STARRA-闪星品牌故事.md)
 
 For a bug report, open a [GitHub issue](https://github.com/IYNAIT0110/STArra/issues) with the application version, Windows version, reproduction steps, and a screenshot. For preview problems, include the file extension and relevant thumbnail-provider information. Do not attach credentials or private project originals.
